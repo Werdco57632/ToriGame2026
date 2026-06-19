@@ -1,0 +1,1 @@
+description = "\"Invisible bush - STOP PLANTING OTHER\nSTUFF HERE! IT'S KILLING\n MY BUSH!!!!\""

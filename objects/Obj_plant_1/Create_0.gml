@@ -1,0 +1,1 @@
+description = "\"Weeds - useless plants.\nBurn if stressed.\""

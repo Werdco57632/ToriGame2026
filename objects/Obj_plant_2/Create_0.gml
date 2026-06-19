@@ -1,0 +1,1 @@
+description = "\"Power plant - uranium fueled.\nVery much worthy of being in\nthe plant room.\""

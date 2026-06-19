@@ -1,0 +1,1 @@
+if (debug_on) { plot--; line = 0 }

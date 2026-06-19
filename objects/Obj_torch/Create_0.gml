@@ -1,0 +1,1 @@
+if (Obj_master.catnip_door_open) {instance_destroy(self)}

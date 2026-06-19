@@ -1,0 +1,1 @@
+description = "\"Cosmic plant - strange plant with\nunknown effects.\""

@@ -1,0 +1,1 @@
+if (Obj_master.plot < 2) {instance_destroy(self)}

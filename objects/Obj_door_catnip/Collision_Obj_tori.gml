@@ -1,0 +1,1 @@
+if (is_open) room_goto(Room_catnip)
