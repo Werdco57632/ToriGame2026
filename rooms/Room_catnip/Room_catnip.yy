@@ -20,6 +20,7 @@
     {"name":"inst_76F4C98D","path":"rooms/Room_catnip/Room_catnip.yy",},
     {"name":"inst_560F3564","path":"rooms/Room_catnip/Room_catnip.yy",},
     {"name":"inst_63C75D6F","path":"rooms/Room_catnip/Room_catnip.yy",},
+    {"name":"inst_4E3BABC6","path":"rooms/Room_catnip/Room_catnip.yy",},
   ],
   "isDnd":false,
   "layers":[
@@ -40,13 +41,14 @@
         {"$GMRInstance":"v4","%Name":"inst_76F4C98D","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_76F4C98D","objectId":{"name":"Obj_wall","path":"objects/Obj_wall/Obj_wall.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.5,"scaleY":0.75,"x":208.0,"y":384.0,},
         {"$GMRInstance":"v4","%Name":"inst_560F3564","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_560F3564","objectId":{"name":"Obj_wall","path":"objects/Obj_wall/Obj_wall.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.5,"scaleY":0.75,"x":368.0,"y":384.0,},
         {"$GMRInstance":"v4","%Name":"inst_63C75D6F","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_63C75D6F","objectId":{"name":"Obj_door_return","path":"objects/Obj_door_return/Obj_door_return.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":-0.75,"scaleY":1.0,"x":640.0,"y":272.0,},
+        {"$GMRInstance":"v4","%Name":"inst_4E3BABC6","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_4E3BABC6","objectId":{"name":"Obj_door_tree","path":"objects/Obj_door_tree/Obj_door_tree.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":256.0,"y":176.0,},
       ],"layers":[],"name":"Walls","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRBackgroundLayer":"","%Name":"Background","animationFPS":0.0,"animationSpeedType":0,"colour":4294967295,"depth":200,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"hspeed":0.0,"htiled":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Background","properties":[],"resourceType":"GMRBackgroundLayer","resourceVersion":"2.0","spriteId":{"name":"Spr_bg_catnip","path":"sprites/Spr_bg_catnip/Spr_bg_catnip.yy",},"stretch":false,"userdefinedAnimFPS":false,"userdefinedDepth":false,"visible":true,"vspeed":0.0,"vtiled":false,"x":0,"y":0,},
   ],
   "name":"Room_catnip",
   "parent":{
-    "name":"Tori2026Game",
-    "path":"Tori2026Game.yyp",
+    "name":"Rooms",
+    "path":"folders/Rooms.yy",
   },
   "parentRoom":null,
   "physicsSettings":{

@@ -1,0 +1,1 @@
+if (Obj_master.plot < 4 && room == Room_hub) {instance_destroy(self)}

@@ -16,3 +16,8 @@ in_plot = 0
 catnip_door_open = false
 
 room_goto(Room_hub)
+
+function debug_skip() {
+	if (debug_on && keyboard_check(ord("C"))) {return true}
+	return false
+}

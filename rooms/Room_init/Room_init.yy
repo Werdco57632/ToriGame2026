@@ -21,8 +21,8 @@
   ],
   "name":"Room_init",
   "parent":{
-    "name":"Tori2026Game",
-    "path":"Tori2026Game.yyp",
+    "name":"Rooms",
+    "path":"folders/Rooms.yy",
   },
   "parentRoom":null,
   "physicsSettings":{

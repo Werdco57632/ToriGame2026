@@ -1,0 +1,1 @@
+if (Obj_master.plot > 5) room_goto(Room_tech)

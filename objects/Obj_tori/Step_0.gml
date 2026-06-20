@@ -26,6 +26,7 @@ if (Obj_master.in_plot == 0) {
 		var catnip_door = collision_rectangle(bbox_left-i_mar,bbox_top-i_mar,bbox_right+i_mar,bbox_bottom+i_mar,Obj_door_catnip,false,true)
 		var torch = collision_rectangle(bbox_left-i_mar,bbox_top-i_mar,bbox_right+i_mar,bbox_bottom+i_mar,Obj_torch,false,true)
 		var cosmic = collision_rectangle(bbox_left-i_mar,bbox_top-i_mar,bbox_right+i_mar,bbox_bottom+i_mar,Obj_plant_4,false,true)
+		var karen = collision_rectangle(bbox_left-i_mar,bbox_top-i_mar,bbox_right+i_mar,bbox_bottom+i_mar,Obj_karen,false,true)
 	
 		show_debug_message("use")
 	
@@ -42,6 +43,9 @@ if (Obj_master.in_plot == 0) {
 		}
 		else if (cosmic != noone && Obj_master.plot == 0) {
 			Obj_master.start_plot(1)
+		}
+		else if (karen != noone && Obj_master.plot == 5) {
+			Obj_master.start_plot(6)
 		}
 		
 		if (checking != noone) {

@@ -4,7 +4,7 @@ if (text_pos < string_length(act_text)) {
 	text_pos += text_speed
 	if (string_char_at(act_text,text_pos) != " ") {
 		//who = 0 is player or description
-		if (who = 0) {
+		if (true) {
 			sprite_index = Spr_diabox
 			audio_stop_sound(Sound_dia_check)
 			audio_play_sound(Sound_dia_check, 0, 0)
@@ -42,7 +42,7 @@ if (text_pos < string_length(act_text)) {
 	}
 }
 
-if (keyboard_check_pressed(Obj_master.bt_use) && (text_pos >= string_length(act_text)) && show == 1) {
+if ((keyboard_check_pressed(Obj_master.bt_use) || Obj_master.debug_skip()) && (text_pos >= string_length(act_text)) && show == 1) {
 	text_pos = 1
 	Obj_tori.can_check = false
 	show = 0
@@ -51,6 +51,6 @@ if (keyboard_check_pressed(Obj_master.bt_use) && (text_pos >= string_length(act_
 	if (Obj_master.in_plot == -1) { Obj_master.in_plot = 0}
 	else if (Obj_master.in_plot == 1) { Obj_master.line++ }
 }
-if (keyboard_check_pressed(Obj_master.bt_sprint)) {
+if (keyboard_check_pressed(Obj_master.bt_sprint) || Obj_master.debug_skip()) {
 	text_pos = string_length(act_text)
 }

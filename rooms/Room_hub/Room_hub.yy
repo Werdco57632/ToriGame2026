@@ -14,6 +14,11 @@
     {"name":"inst_605C7FBA","path":"rooms/Room_hub/Room_hub.yy",},
     {"name":"inst_403E8DAE","path":"rooms/Room_hub/Room_hub.yy",},
     {"name":"inst_4718F636","path":"rooms/Room_hub/Room_hub.yy",},
+    {"name":"inst_4B4550A3","path":"rooms/Room_hub/Room_hub.yy",},
+    {"name":"inst_4F291CD7","path":"rooms/Room_hub/Room_hub.yy",},
+    {"name":"inst_4054360E","path":"rooms/Room_hub/Room_hub.yy",},
+    {"name":"inst_26623D7A","path":"rooms/Room_hub/Room_hub.yy",},
+    {"name":"inst_3D6F8667","path":"rooms/Room_hub/Room_hub.yy",},
   ],
   "isDnd":false,
   "layers":[
@@ -30,6 +35,11 @@
         {"$GMRInstance":"v4","%Name":"inst_2DDC477B","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_2DDC477B","objectId":{"name":"Obj_door_catnip","path":"objects/Obj_door_catnip/Obj_door_catnip.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":-32.0,"y":256.0,},
         {"$GMRInstance":"v4","%Name":"inst_403E8DAE","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_403E8DAE","objectId":{"name":"Obj_torch","path":"objects/Obj_torch/Obj_torch.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":160.0,"y":352.0,},
         {"$GMRInstance":"v4","%Name":"inst_4718F636","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_4718F636","objectId":{"name":"Obj_lucifer","path":"objects/Obj_lucifer/Obj_lucifer.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":128.0,"y":288.0,},
+        {"$GMRInstance":"v4","%Name":"inst_4B4550A3","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_4B4550A3","objectId":{"name":"Obj_scarecrow","path":"objects/Obj_scarecrow/Obj_scarecrow.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":160.0,"y":320.0,},
+        {"$GMRInstance":"v4","%Name":"inst_4F291CD7","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_4F291CD7","objectId":{"name":"Obj_door_weapons","path":"objects/Obj_door_weapons/Obj_door_weapons.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":416.0,"y":160.0,},
+        {"$GMRInstance":"v4","%Name":"inst_4054360E","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_4054360E","objectId":{"name":"Obj_door_tech","path":"objects/Obj_door_tech/Obj_door_tech.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":544.0,"y":288.0,},
+        {"$GMRInstance":"v4","%Name":"inst_26623D7A","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_26623D7A","objectId":{"name":"Obj_door_throne","path":"objects/Obj_door_throne/Obj_door_throne.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":256.0,"y":160.0,},
+        {"$GMRInstance":"v4","%Name":"inst_3D6F8667","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":2,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_3D6F8667","objectId":{"name":"Obj_karen","path":"objects/Obj_karen/Obj_karen.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":-1.0,"scaleY":1.0,"x":608.0,"y":320.0,},
       ],"layers":[],"name":"Instances","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRInstanceLayer":"","%Name":"Walls","depth":200,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"instances":[
         {"$GMRInstance":"v4","%Name":"inst_30C32CB2","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_30C32CB2","objectId":{"name":"Obj_wall","path":"objects/Obj_wall/Obj_wall.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":4.0,"x":-32.0,"y":224.0,},
@@ -41,8 +51,8 @@
   ],
   "name":"Room_hub",
   "parent":{
-    "name":"Tori2026Game",
-    "path":"Tori2026Game.yyp",
+    "name":"Rooms",
+    "path":"folders/Rooms.yy",
   },
   "parentRoom":null,
   "physicsSettings":{
